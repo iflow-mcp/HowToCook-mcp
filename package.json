@@ -1,5 +1,5 @@
 {
-  "name": "howtocook-mcp",
+  "name": "@iflow-mcp/howtocook-mcp",
   "version": "0.1.1",
   "type": "module",
   "main": "build/index.js",
